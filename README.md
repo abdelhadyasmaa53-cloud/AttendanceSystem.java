@@ -1,6 +1,6 @@
 Student Attendance System
-  A simple desktop application built with Java Swing to manage student records and track attendance.
-  The project demonstrates the use of HashMap, HashSet, and ActionListener in a graphical user interface.
+ - A simple desktop application built with Java Swing to manage student records and track attendance.
+ - The project demonstrates the use of HashMap, HashSet, and ActionListener in a graphical user interface.
 
 Features
  - Add students using a unique student ID and name.
