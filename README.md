@@ -22,5 +22,5 @@ Technologies used
  - ActionListener (handles button actions)
    
 Data storage
-  Student records and attendance are stored in memory while the application is running.
-  The data is not saved permanently and will be cleared when the application is closed.
+ - Student records and attendance are stored in memory while the application is running.
+ - The data is not saved permanently and will be cleared when the application is closed.
